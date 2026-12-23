@@ -7,7 +7,9 @@ Live: **https://gnatykoleg.github.io/english-tutor/**
 
 - **Login** saved in `localStorage` — registration rejects a login that already exists (case-insensitive).
 - **Level picker** (A1 → A2 → B1 → B2 → C1 → C2); a "level up" prompt appears when all topics of a level are passed.
-- **12 topics** with a short lesson, pictures, a chart, a 6-question quiz and links to more practice.
+- **30 topics** (5 per level) with a short lesson, pictures, a 6-question quiz and links to more practice.
+- **Interactive practice** in every topic: fill the gap, build the sentence, match the pairs (ungraded).
+- **Wordwall links** per topic (community games by keyword; Wordwall blocks bots, so links follow its public URL pattern and are not auto-checked).
 - **Pictures from Wikimedia Commons** — every image shows author, license and a link to its source page.
 - **Charts** drawn as inline SVG; each one cites its source and license.
 - **Progress** (best score, attempts, average per level) stored per login in the browser.
@@ -35,7 +37,11 @@ js/storage.js         users, session, progress (localStorage)
 js/charts.js          SVG bar and timeline charts
 js/views/             login, levels, home, topic (+ quiz)
 data/levels.js        CEFR levels
-data/topics.js        lessons, quizzes, chart data, links
+data/topics.js        first 12 topics: lessons, quizzes, chart data, links
+data/topics-extra.js  18 more topics (with their own practice and Wordwall keywords)
+data/practice.js      practice exercises for the first 12 topics
+data/wordwall.js      Wordwall keywords and link builder
+js/practice.js        interactive exercise engine
 data/images.json      generated image metadata (author, license)
 scripts/fetch-images.mjs   refreshes data/images.json from Wikimedia Commons
 .github/workflows/pages.yml  GitHub Pages deployment
