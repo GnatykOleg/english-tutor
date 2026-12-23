@@ -1,0 +1,100 @@
+{
+  "apple": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_Apple.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg",
+    "author": "Abhijit Tembhekar from Mumbai, India",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "banana": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Banana-Single.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Banana-Single.jpg",
+    "author": "Evan-Amos",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "pizza": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg",
+    "author": "igorovsyannykov",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "coffee": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cup_of_Coffee.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Cup_of_Coffee.jpg",
+    "author": "None of Your Business",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "cat": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cat_November_2010-1a.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg",
+    "author": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "dog": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden_Retriever_Dukedestiny01_drvd.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_Dukedestiny01_drvd.jpg",
+    "author": "Janneke Vreugdenhil; derivative work: Anka Friedrich",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  "bicycle": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bicycle_reflections.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Bicycle_reflections.jpg",
+    "author": "Tomascastelazo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plane": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aeroflot_Airbus_A330_Kustov.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Aeroflot_Airbus_A330_Kustov.jpg",
+    "author": "Sergey Kustov",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "balloon": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hot_air_balloon.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Hot_air_balloon.jpg",
+    "author": "Dhanushya Mutharasan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bigben": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Big_Ben_London.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Big_Ben_London.jpg",
+    "author": "Jane Fresco from הרצליה Herzlia, ישראל Israel",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "towerbridge": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tower_Bridge_from_Shad_Thames.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_from_Shad_Thames.jpg",
+    "author": "Colin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "liberty": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty%2C_NY.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty%2C_NY.jpg",
+    "author": "William Warby",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "sydney": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Opera_House_-_Dec_2008.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "tajmahal": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal_(Edited).jpeg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg",
+    "author": "Yann; edited by Jim Carter",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+}
