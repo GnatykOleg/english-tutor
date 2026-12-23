@@ -14,6 +14,8 @@ export const levelStats = (user, levelId) => {
   return { topics, done, avg };
 };
 
+const filter = { q: '', kind: 'all' };
+
 export function renderHome(root, user, rerender) {
   const idx = LEVELS.findIndex((l) => l.id === user.level);
   const level = LEVELS[idx];
@@ -38,20 +40,14 @@ export function renderHome(root, user, rerender) {
       ${allDone && !next ? '<div class="feedback ok" style="margin-top:14px">👑 You completed every level. Amazing work!</div>' : ''}
     </section>
 
-    <h2 style="margin:24px 4px 12px">Topics</h2>
-    <div class="grid cols">
-      ${topics.map((t) => {
-        const p = user.progress[t.id];
-        const passed = p && p.best / p.total >= PASS;
-        return `
-        <a class="card level-card" href="#/topic/${t.id}" style="text-decoration:none">
-          <div style="font-size:2.2rem">${t.emoji}</div>
-          <h3>${esc(t.title)}</h3>
-          <p class="muted">${esc(t.intro)}</p>
-          <span class="pill ${passed ? 'done' : ''}">${p ? `${passed ? '✓ ' : ''}Best ${p.best}/${p.total}` : 'Not started'}</span>
-        </a>`;
-      }).join('')}
+    <div class="row spread" style="margin:24px 4px 12px">
+      <h2 style="margin:0">Topics <span class="muted" id="count"></span></h2>
+      <input type="text" id="q" placeholder="Search topics…" value="${esc(filter.q)}" style="max-width:240px" />
     </div>
+    <div class="tabs" id="kinds" style="margin-top:0">
+      ${[['all', 'All'], ['vocab', '📚 Vocabulary'], ['grammar', '🧩 Grammar'], ['todo', '⭐ Not passed']].map(([k, l]) => `<button type="button" data-k="${k}" class="${filter.kind === k ? 'on' : ''}">${l}</button>`).join('')}
+    </div>
+    <div class="grid cols" id="grid"></div>
 
     <section class="card" style="margin-top:24px">
       <h3>📈 Your progress by level</h3>
@@ -63,6 +59,37 @@ export function renderHome(root, user, rerender) {
       ${barChart(LEVELS.map((l) => [l.id, levelStats(user, l.id).avg]), { unit: '%', max: 100, title: 'Average score per level' })}
       <button class="btn ghost small" id="reset">Reset my progress</button>
     </section>`;
+
+  const drawGrid = () => {
+    const q = filter.q.trim().toLowerCase();
+    const list = topics.filter((t) => {
+      const p = user.progress[t.id];
+      const passed = p && p.best / p.total >= PASS;
+      if (filter.kind === 'vocab' && t.kind !== 'vocab') return false;
+      if (filter.kind === 'grammar' && t.kind === 'vocab') return false;
+      if (filter.kind === 'todo' && passed) return false;
+      return !q || `${t.title} ${t.intro}`.toLowerCase().includes(q);
+    });
+    $('#count', root).textContent = `(${list.length})`;
+    $('#grid', root).innerHTML = list.map((t) => {
+      const p = user.progress[t.id];
+      const passed = p && p.best / p.total >= PASS;
+      return `
+        <a class="card level-card" href="#/topic/${t.id}" style="text-decoration:none">
+          <div style="font-size:2rem">${t.emoji}</div>
+          <h3>${esc(t.title)}</h3>
+          <p class="muted">${esc(t.intro)}</p>
+          <span class="pill ${passed ? 'done' : ''}">${p ? `${passed ? '✓ ' : ''}Best ${p.best}/${p.total}` : 'Not started'}</span>
+        </a>`;
+    }).join('') || '<p class="muted">No topics match your search.</p>';
+  };
+  drawGrid();
+  $('#q', root).addEventListener('input', (e) => { filter.q = e.target.value; drawGrid(); });
+  $$('#kinds button', root).forEach((b) => b.addEventListener('click', () => {
+    filter.kind = b.dataset.k;
+    $$('#kinds button', root).forEach((x) => x.classList.toggle('on', x === b));
+    drawGrid();
+  }));
 
   const up = $('#up', root);
   if (up) up.onclick = () => { setLevel(next.id); rerender(); };
