@@ -17,6 +17,18 @@ const FILES = {
   liberty: 'Statue of Liberty, NY.jpg',
   sydney: 'Sydney Opera House - Dec 2008.jpg',
   tajmahal: 'Taj Mahal (Edited).jpeg',
+  rainbow: 'Double-alaskan-rainbow.jpg',
+  flower: 'Magnolia grandiflora - flower 1.jpg',
+  livingroom: 'Sittingroom-edit1.jpg',
+  bread: 'Korb mit Brötchen.JPG',
+  tea: 'Longjing tea steeping in gaiwan.jpg',
+  supermarket: 'Stop&Shop.jpg',
+  money: 'Euro coins and banknotes (cropped).jpg',
+  suitcase: 'Suitcase1.jpg',
+  passport: 'Passports-assorted.jpg',
+  everest: 'Mt. Everest from Gokyo Ri November 5, 2012.jpg',
+  rain: 'Hard rain on a roof.jpg',
+  library: 'SanDiegoCityCollegeLearningResource - bookshelf.jpg',
 };
 
 const API = 'https://commons.wikimedia.org/w/api.php';

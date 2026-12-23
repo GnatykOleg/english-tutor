@@ -96,5 +96,89 @@
     "author": "Yann; edited by Jim Carter",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "rainbow": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Double-alaskan-rainbow.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Double-alaskan-rainbow.jpg",
+    "author": "Eric Rolph at English Wikipedia",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "flower": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnolia_grandiflora_-_flower_1.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Magnolia_grandiflora_-_flower_1.jpg",
+    "author": "Ianaré Sévi",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "livingroom": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sittingroom-edit1.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Sittingroom-edit1.jpg",
+    "author": "Mruk20",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "bread": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Korb_mit_Br%C3%B6tchen.JPG?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG",
+    "author": "3268zauber",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "tea": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Longjing_tea_steeping_in_gaiwan.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Longjing_tea_steeping_in_gaiwan.jpg",
+    "author": "Difference engine",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "supermarket": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stop%26Shop.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Stop%26Shop.jpg",
+    "author": "NYC Guru",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "money": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Euro_coins_and_banknotes_(cropped).jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes_(cropped).jpg",
+    "author": "Avij",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  "suitcase": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Suitcase1.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Suitcase1.jpg",
+    "author": "JEXP",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "passport": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Passports-assorted.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Passports-assorted.jpg",
+    "author": "Normadic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "everest": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt._Everest_from_Gokyo_Ri_November_5%2C_2012.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Mt._Everest_from_Gokyo_Ri_November_5%2C_2012.jpg",
+    "author": "Rdevany",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "rain": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hard_rain_on_a_roof.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Hard_rain_on_a_roof.jpg",
+    "author": "W.carter",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "library": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SanDiegoCityCollegeLearningResource_-_bookshelf.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:SanDiegoCityCollegeLearningResource_-_bookshelf.jpg",
+    "author": "Joe Crawford from Moorpark, California, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
   }
 }

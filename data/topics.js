@@ -333,7 +333,34 @@ const BASE = [
   },
 ];
 
-export const TOPICS = [...BASE, ...EXTRA];
+const MORE_IMAGES = {
+  'a1-numbers-colors': [['rainbow', 'A rainbow has seven colors.'], ['flower', 'a white flower']],
+  'a1-there-is': [['livingroom', 'There is a sofa in the living room.']],
+  'a1-food-animals': [['bread', 'some bread'], ['tea', 'a cup of tea']],
+  'a1-be-countries': [['passport', 'My passport is from Ukraine.']],
+  'a2-shopping': [['supermarket', 'at the supermarket'], ['bread', 'some bread'], ['tea', 'a cup of tea'], ['money', 'How much is it?']],
+  'a2-comparatives': [['everest', 'Everest is the highest mountain in the world.']],
+  'a2-modals': [['passport', 'You must show your passport.']],
+  'a2-routine': [['tea', 'I always drink tea at five.']],
+  'a2-travel-past': [['suitcase', 'We packed our suitcase.']],
+  'b1-phrasal-verbs': [['suitcase', 'pack your suitcase'], ['passport', 'check your passport']],
+  'b1-future': [['suitcase', 'I’m going to pack tonight.']],
+  'b2-linking': [['rain', 'Despite the rain, we went out.']],
+  'b2-conditionals': [['rain', 'If it rains, we will stay home.']],
+  'b2-wish': [['everest', 'I wish I could climb Everest!']],
+  'c1-word-formation': [['library', 'library → librarian, literacy, literate']],
+  'c1-collocations': [['rain', 'heavy rain'], ['money', 'make money']],
+  'c2-synonyms': [['everest', 'to gaze at the summit']],
+  'c2-figurative': [['rainbow', 'a rainbow of colors'], ['rain', 'The rain was a curtain of silver.']],
+  'c2-idioms': [['rain', 'It’s raining cats and dogs.']],
+};
+
+const withMoreImages = (t) => ({
+  ...t,
+  images: [...t.images, ...(MORE_IMAGES[t.id] || []).map(([id, caption]) => ({ id, caption }))],
+});
+
+export const TOPICS = [...BASE, ...EXTRA].map(withMoreImages);
 
 export const topicsByLevel = (level) => TOPICS.filter((t) => t.level === level);
 export const topicById = (id) => TOPICS.find((t) => t.id === id);
