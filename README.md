@@ -1,3 +1,60 @@
-# English Tutor
+# 🎓 English Tutor
 
-Work in progress.
+A friendly, dependency-free web app for learning English from **A1 to C2**.
+Live: **https://gnatykoleg.github.io/english-tutor/**
+
+## Features
+
+- **Login** saved in `localStorage` — registration rejects a login that already exists (case-insensitive).
+- **Level picker** (A1 → A2 → B1 → B2 → C1 → C2); a "level up" prompt appears when all topics of a level are passed.
+- **12 topics** with a short lesson, pictures, a chart, a 6-question quiz and links to more practice.
+- **Pictures from Wikimedia Commons** — every image shows author, license and a link to its source page.
+- **Charts** drawn as inline SVG; each one cites its source and license.
+- **Progress** (best score, attempts, average per level) stored per login in the browser.
+
+## Data & privacy
+
+Everything lives in your browser under the `localStorage` key `english-tutor:v1`. There is no server and no password — the login is only a local profile name.
+
+## Run locally
+
+No build step. Serve the folder with any static server (ES modules need `http://`):
+
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000
+```
+
+## Project layout
+
+```
+index.html            app shell
+css/styles.css        design system
+js/main.js            hash router (#/, #/levels, #/topic/<id>)
+js/storage.js         users, session, progress (localStorage)
+js/charts.js          SVG bar and timeline charts
+js/views/             login, levels, home, topic (+ quiz)
+data/levels.js        CEFR levels
+data/topics.js        lessons, quizzes, chart data, links
+data/images.json      generated image metadata (author, license)
+scripts/fetch-images.mjs   refreshes data/images.json from Wikimedia Commons
+.github/workflows/pages.yml  GitHub Pages deployment
+```
+
+## Adding content
+
+1. Add a topic object to `data/topics.js` (see existing ones for the shape).
+2. For a new picture, add `id: 'File name.jpg'` to `FILES` in `scripts/fetch-images.mjs` and run `node scripts/fetch-images.mjs`.
+3. Always cite the source and license of any chart data and check that outbound links work.
+
+## Deployment
+
+Pushing to `main` runs the **Deploy to GitHub Pages** workflow. Pages is configured with *Source: GitHub Actions*.
+
+## Credits & licenses
+
+- Code: [MIT](LICENSE).
+- Pictures: [Wikimedia Commons](https://commons.wikimedia.org/) under the licenses shown beside each image (CC BY, CC BY-SA, CC0, public domain).
+- Letter frequency and language speaker data: [Wikipedia](https://en.wikipedia.org/) (CC BY-SA 4.0). Speaker numbers are rounded approximations.
+- "Adverbs of frequency" and "conditionals" charts are teaching guides, not statistics.
+- More practice: [BBC Learning English](https://www.bbc.co.uk/learningenglish), [Cambridge English](https://www.cambridgeenglish.org/learning-english/), [EF](https://www.ef.com/wwen/english-resources/english-grammar/), [Perfect English Grammar](https://www.perfect-english-grammar.com/).
