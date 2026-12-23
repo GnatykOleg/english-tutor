@@ -2,6 +2,7 @@ import { currentUser, signOut } from './storage.js';
 import { renderLogin } from './views/login.js';
 import { renderLevels } from './views/levels.js';
 import { renderHome } from './views/home.js';
+import { renderReview } from './views/review.js';
 import { renderTopic } from './views/topic.js';
 import { esc, $ } from './util.js';
 
@@ -33,6 +34,7 @@ function render() {
   if (!user.level || route === 'levels') {
     return renderLevels(view, user, () => { location.hash = '#/'; render(); });
   }
+  if (route === 'review') return renderReview(view, user);
   if (route === 'topic' && arg) return renderTopic(view, user, arg, render);
   renderHome(view, user, render);
 }

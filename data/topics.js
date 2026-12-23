@@ -16,6 +16,7 @@ import { B1V } from './gen/b1v.js';
 import { B1G } from './gen/b1g.js';
 import { B2V } from './gen/b2v.js';
 import { B2G } from './gen/b2g.js';
+import { AUTO_IMAGES } from './auto-images.js';
 
 const BASE = [
   // ───────────── A1 ─────────────
@@ -384,7 +385,7 @@ const withMoreImages = (t) => ({
   ...t,
   images: [
     ...t.images,
-    ...[...(MORE_IMAGES[t.id] || []), ...(MORE_IMAGES_2[t.id] || [])].map(([id, caption]) => ({ id, caption })),
+    ...[...(MORE_IMAGES[t.id] || []), ...(MORE_IMAGES_2[t.id] || []), ...(AUTO_IMAGES[t.id] || [])].map(([id, caption]) => ({ id, caption })),
   ],
 });
 

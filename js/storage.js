@@ -81,6 +81,25 @@ export function saveResult(topicId, score, total) {
     p.at = Date.now();
     u.progress[topicId] = p;
   });
+  recordActivity(score * 10);
+}
+
+const dayKey = (t = Date.now()) => new Date(t).toISOString().slice(0, 10);
+
+// Records study activity: updates the daily streak and XP.
+export function recordActivity(xp = 0) {
+  update((u) => {
+    const st = u.stats || { streak: 0, best: 0, last: null, xp: 0 };
+    const today = dayKey();
+    if (st.last !== today) {
+      const yesterday = dayKey(Date.now() - 864e5);
+      st.streak = st.last === yesterday ? st.streak + 1 : 1;
+      st.best = Math.max(st.best || 0, st.streak);
+      st.last = today;
+    }
+    st.xp = (st.xp || 0) + xp;
+    u.stats = st;
+  });
 }
 
 export function resetProgress() {

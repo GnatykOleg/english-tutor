@@ -15,6 +15,36 @@ async function images() {
 const licenseLink = (img) =>
   img.licenseUrl ? `<a href="${esc(img.licenseUrl)}" target="_blank" rel="noopener">${esc(img.license)}</a>` : esc(img.license);
 
+function renderFlashcards(host, words) {
+  let deck = [...words];
+  let known = 0;
+  const show = () => {
+    if (!deck.length) {
+      host.innerHTML = `<h2>🃏 Flashcards</h2><div class="feedback ok">All ${words.length} cards done — you knew ${known} at first sight.</div>
+        <button class="btn small" id="fc-again" style="margin-top:12px">Restart</button>`;
+      $('#fc-again', host).onclick = () => { deck = [...words]; known = 0; show(); };
+      return;
+    }
+    const [w, m, ex] = deck[0];
+    host.innerHTML = `
+      <div class="row spread"><h2 style="margin:0">🃏 Flashcards</h2><span class="muted">${deck.length} left</span></div>
+      <button type="button" class="flash" id="flip"><span class="fw">${esc(w)}</span><span class="fh">Tap to flip</span></button>
+      <div class="row" id="fc-btns" style="justify-content:center;margin-top:12px;visibility:hidden">
+        <button class="btn ghost small" id="fc-no">🔁 Again</button>
+        <button class="btn small" id="fc-yes">✅ I know it</button></div>`;
+    const flip = $('#flip', host);
+    flip.onclick = () => {
+      flip.classList.add('back');
+      flip.innerHTML = `<span class="fw">${esc(m)}</span><span class="fh">${esc(ex)}</span>`;
+      $('#fc-btns', host).style.visibility = 'visible';
+    };
+    $('#fc-yes', host).onclick = () => { if (!seen.has(w)) known++; deck.shift(); show(); };
+    $('#fc-no', host).onclick = () => { seen.add(w); deck.push(deck.shift()); show(); };
+  };
+  const seen = new Set();
+  show();
+}
+
 export async function renderTopic(root, user, topicId, rerender) {
   const topic = topicById(topicId);
   if (!topic) { location.hash = '#/'; return; }
@@ -39,6 +69,7 @@ export async function renderTopic(root, user, topicId, rerender) {
         </figure>`).join('')}</div>` : ''}
     </section>
     ${renderChart(topic.chart)}
+    ${topic.words ? '<section class="card" style="margin-top:16px" id="cards"></section>' : ''}
     ${practice ? '<section class="card" style="margin-top:16px" id="practice"></section>' : ''}
     <section class="card" style="margin-top:16px" id="quiz"></section>
     <section class="card sources" style="margin-top:16px">
@@ -46,6 +77,7 @@ export async function renderTopic(root, user, topicId, rerender) {
       <ul>${[...wordwallLinks(topic.id, topic.ww), ...topic.links].map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a> — ${esc(l.note)}</li>`).join('')}</ul>
     </section>`;
 
+  if (topic.words) renderFlashcards($('#cards', root), topic.words);
   if (practice) renderPractice($('#practice', root), practice);
   const box = $('#quiz', root);
   const startScreen = () => {
