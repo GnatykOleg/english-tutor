@@ -5,7 +5,9 @@ const BBC = { title: 'BBC Learning English', url: 'https://www.bbc.co.uk/learnin
 const CAMBRIDGE = { title: 'Cambridge English — free learning resources', url: 'https://www.cambridgeenglish.org/learning-english/' };
 const EF = { title: 'EF English grammar guides', url: 'https://www.ef.com/wwen/english-resources/english-grammar/' };
 
-export const TOPICS = [
+import { EXTRA } from './topics-extra.js';
+
+const BASE = [
   // ───────────── A1 ─────────────
   {
     id: 'a1-food-animals', level: 'A1', emoji: '🍎', title: 'Food & animals',
@@ -330,6 +332,8 @@ export const TOPICS = [
     links: [{ ...CAMBRIDGE, note: 'C2 Proficiency resources.' }, { ...BBC, note: 'Advanced listening and vocabulary.' }],
   },
 ];
+
+export const TOPICS = [...BASE, ...EXTRA];
 
 export const topicsByLevel = (level) => TOPICS.filter((t) => t.level === level);
 export const topicById = (id) => TOPICS.find((t) => t.id === id);

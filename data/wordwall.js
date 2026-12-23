@@ -15,8 +15,8 @@ export const WORDWALL = {
   'c2-register': ['formal-and-informal', 'register'],
 };
 
-export const wordwallLinks = (id) =>
-  (WORDWALL[id] || []).map((k) => ({
+export const wordwallLinks = (id, extra) =>
+  (extra || WORDWALL[id] || []).map((k) => ({
     title: `Wordwall — “${k.replaceAll('-', ' ')}” games`,
     url: `https://wordwall.net/community/${k}`,
     note: 'Free interactive games made by teachers.',

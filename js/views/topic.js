@@ -23,6 +23,7 @@ export async function renderTopic(root, user, topicId, rerender) {
 
   const used = topic.images.map((i) => ({ ...imgs[i.id], caption: i.caption })).filter((i) => i.src);
   const prev = user.progress[topic.id];
+  const practice = topic.practice || PRACTICE[topic.id];
 
   root.innerHTML = `
     <div class="crumbs"><a href="#/">← Back to ${esc(topic.level)} topics</a></div>
@@ -38,14 +39,14 @@ export async function renderTopic(root, user, topicId, rerender) {
         </figure>`).join('')}</div>` : ''}
     </section>
     ${renderChart(topic.chart)}
-    ${PRACTICE[topic.id] ? '<section class="card" style="margin-top:16px" id="practice"></section>' : ''}
+    ${practice ? '<section class="card" style="margin-top:16px" id="practice"></section>' : ''}
     <section class="card" style="margin-top:16px" id="quiz"></section>
     <section class="card sources" style="margin-top:16px">
       <h3>🔗 Practice more</h3>
-      <ul>${[...wordwallLinks(topic.id), ...topic.links].map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a> — ${esc(l.note)}</li>`).join('')}</ul>
+      <ul>${[...wordwallLinks(topic.id, topic.ww), ...topic.links].map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a> — ${esc(l.note)}</li>`).join('')}</ul>
     </section>`;
 
-  if (PRACTICE[topic.id]) renderPractice($('#practice', root), PRACTICE[topic.id]);
+  if (practice) renderPractice($('#practice', root), practice);
   const box = $('#quiz', root);
   const startScreen = () => {
     box.innerHTML = `
