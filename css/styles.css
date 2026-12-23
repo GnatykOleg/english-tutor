@@ -104,3 +104,10 @@ figcaption { font-size: .78rem; color: var(--muted); margin-top: 6px; }
 .vocab li { background: #faf9ff; border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px; }
 .vocab .ex { margin-top: 4px; font-size: .9rem; }
 .lesson ul.vocab { padding-left: 0; }
+
+.flash { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 170px; margin-top: 14px; padding: 20px; border-radius: 18px; border: 2px dashed var(--line); background: linear-gradient(135deg, #faf9ff, #eefcfb); cursor: pointer; font: inherit; color: var(--ink); text-align: center; }
+.flash.back { border-style: solid; border-color: var(--primary); }
+.flash .fw { font-size: 1.6rem; font-weight: 800; }
+.flash .fh { color: var(--muted); font-size: .95rem; }
+.stats { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.stat { background: #faf9ff; border: 1px solid var(--line); border-radius: 14px; padding: 8px 14px; font-weight: 700; }

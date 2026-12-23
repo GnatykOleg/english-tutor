@@ -33,6 +33,11 @@ export function renderHome(root, user, rerender) {
         </div>
         <a class="btn ghost small" href="#/levels">Change level</a>
       </div>
+      <div class="stats">
+        <span class="stat">🔥 ${user.stats?.streak || 0}-day streak</span>
+        <span class="stat">⭐ ${user.stats?.xp || 0} XP</span>
+        <a class="btn small" href="#/review">🎲 Mixed review</a>
+      </div>
       <p style="margin:16px 0 6px"><b>${done} / ${topics.length}</b> topics passed (70%+)</p>
       <div class="bar"><i style="width:${topics.length ? (done / topics.length) * 100 : 0}%"></i></div>
       ${allDone && next ? `<div class="feedback ok" style="margin-top:14px">🎉 You finished ${level.id}! Ready for ${next.id}?
