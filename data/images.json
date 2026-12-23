@@ -180,5 +180,250 @@
     "author": "Joe Crawford from Moorpark, California, USA",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "eiffel": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tour_Eiffel_Wikimedia_Commons_(cropped).jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg",
+    "author": "Benh LIEU SONG",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  "colosseum": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseo_2020.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+    "author": "FeaturedPics",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "greatwall": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Wall_of_China_at_Jinshanling-edit.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+    "author": "Severin.stalder",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "fuji": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+    "author": "Suicasmo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "niagara": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/3Falls_Niagara.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:3Falls_Niagara.jpg",
+    "author": "Saffron Blaze",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "hamburger": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/RedDot_Burger.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:RedDot_Burger.jpg",
+    "author": "Hongreddotbrewhouse",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "orange": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Oranges_-_whole-halved-segment.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "strawberry": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "carrot": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vegetable-Carrot-Bundle-wStalks.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  "milk": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Glass_of_Milk_(33657535532).jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Glass_of_Milk_(33657535532).jpg",
+    "author": "NIAID",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "cheese": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/International_cheese_platters.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:International_cheese_platters.jpg",
+    "author": "Tim Reckmann",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "horse": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nokota_Horses_cropped.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg",
+    "author": "François Marchal; derivative work: Dana boomer",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "elephant": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/African_Bush_Elephant.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:African_Bush_Elephant.jpg",
+    "author": "Muhammad Mahdi Karim",
+    "license": "GFDL 1.2",
+    "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+  },
+  "lion": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "penguin": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/South_Shetland-2016-Deception_Island%E2%80%93Chinstrap_penguin_(Pygoscelis_antarctica)_04.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:South_Shetland-2016-Deception_Island%E2%80%93Chinstrap_penguin_(Pygoscelis_antarctica)_04.jpg",
+    "author": "Godot13",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "butterfly": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fesoj_-_Papilio_machaon_(by).jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Fesoj_-_Papilio_machaon_(by).jpg",
+    "author": "fesoj",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "moon": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/FullMoon2010.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+    "author": "Gregory H. Revera",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "beach": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Race_point_(308191326).jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Race_point_(308191326).jpg",
+    "author": "Art01852",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "desert": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rub_al_Khali_002.JPG?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Rub_al_Khali_002.JPG",
+    "author": "Nepenthes",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "island": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Oahu.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Oahu.jpg",
+    "author": "Earth Sciences and Image Analysis, NASA-Johnson Space Center",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  "lake": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Idro_Italy_2005-08-16.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Lake_Idro_Italy_2005-08-16.jpg",
+    "author": "Marius (Commons user)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "piano": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Steinway_Vienna_002.JPG?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Steinway_Vienna_002.JPG",
+    "author": "Gryffindor",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "castle": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Panor%C3%A1mica_Oto%C3%B1o_Alc%C3%A1zar_de_Segovia.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_Oto%C3%B1o_Alc%C3%A1zar_de_Segovia.jpg",
+    "author": "Ángel Sanz de Andrés",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "egg": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolphe_Millot_oeufs-fixed.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Adolphe_Millot_oeufs-fixed.jpg",
+    "author": "Adolphe Millot",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  "sandwich": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bacon%2C_lettuce%2C_tomato%2C_and_avocado.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Bacon%2C_lettuce%2C_tomato%2C_and_avocado.jpg",
+    "author": "Jami430",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tennis": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2013_Australian_Open_-_Guillaume_Rufin.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:2013_Australian_Open_-_Guillaume_Rufin.jpg",
+    "author": "Brendan Dennis",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "swimming": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/40._Schwimmzonen-_und_Mastersmeeting_Enns_2017_100m_Brust_Herren_USC_Traun-9897.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:40._Schwimmzonen-_und_Mastersmeeting_Enns_2017_100m_Brust_Herren_USC_Traun-9897.jpg",
+    "author": "Isiwal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "teacher": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg",
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "firefighter": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/FiremenFightBurningBarn.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:FiremenFightBurningBarn.jpg",
+    "author": "DallasPenner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "taxi": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/TAXI.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:TAXI.jpg",
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "restaurant": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbieri_-_ViaSophia25668.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Barbieri_-_ViaSophia25668.jpg",
+    "author": "Mcg2132",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "garden": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brooklyn_Botanic_Garden_New_York_May_2015_010.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Botanic_Garden_New_York_May_2015_010.jpg",
+    "author": "King of Hearts",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "sun": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Sun_in_white_light.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg",
+    "author": "Matúš Motlo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tree": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Usamljeni_jasen_-_panoramio_(cropped).jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Usamljeni_jasen_-_panoramio_(cropped).jpg",
+    "author": "menergo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "hospital": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hospital-de-Bellvitge.jpg?width=640",
+    "page": "https://commons.wikimedia.org/wiki/File:Hospital-de-Bellvitge.jpg",
+    "author": "H501zalc",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   }
 }
