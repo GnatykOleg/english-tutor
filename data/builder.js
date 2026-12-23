@@ -73,7 +73,7 @@ export function makeLevel(level) {
     ].filter(Boolean);
     return {
       id, level, kind: 'vocab', emoji, title, intro, images, words: usable,
-      lesson: `<ul class="vocab">${words.map(([w, m, ex]) => `<li><b>${esc(w)}</b> — ${esc(m)}<br/><span class="ex">${esc(ex)}</span></li>`).join('')}</ul>`,
+      lesson: `<ul class="vocab">${words.map(([w, m, ex]) => `<li><button type="button" class="say" data-say="${esc(w)}" aria-label="Listen">🔊</button> <b>${esc(w)}</b> — ${esc(m)}<br/><span class="ex">${esc(ex)}</span></li>`).join('')}</ul>`,
       quiz, practice, ww: [slug(title)], links: LINKS.base.concat(LINKS[level]),
     };
   };

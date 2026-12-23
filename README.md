@@ -9,6 +9,7 @@ Live: **https://gnatykoleg.github.io/english-tutor/**
 - **Level picker** (A1 → A2 → B1 → B2 → C1 → C2); a "level up" prompt appears when all topics of a level are passed.
 - **437 topics**: about 100 each for A1, A2, B1 and B2 (vocabulary and grammar), 12 each for C1 and C2, with a short lesson, quiz, interactive practice and links.
 - **Flashcards** on every vocabulary topic, a **mixed review** quiz (10 random questions from your level), a daily **streak** and **XP**.
+- **Listen** buttons (🔊) on every word via the browser's speech synthesis, and a 🌙/☀️ **dark theme** (follows the system setting, remembered in localStorage).
 - Extra pictures for concrete vocabulary topics, found by `scripts/auto-images.mjs` (Wikimedia Commons, author and licence shown under each photo).
 - **Interactive practice** in every topic: fill the gap, build the sentence, match the pairs (ungraded).
 - **Wordwall links** per topic (community games by keyword; Wordwall blocks bots, so links follow its public URL pattern and are not auto-checked).
