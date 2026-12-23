@@ -100,3 +100,7 @@ figcaption { font-size: .78rem; color: var(--muted); margin-top: 6px; }
 .ex-card { border: 2px solid var(--line); border-radius: 16px; padding: 14px; margin: 12px 0; }
 .ex-card.solved { border-color: var(--good); background: #fbfffd; }
 .wordwall { background: linear-gradient(135deg, #fff3d6, #ffe0f0); }
+.vocab { list-style: none; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.vocab li { background: #faf9ff; border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px; }
+.vocab .ex { margin-top: 4px; font-size: .9rem; }
+.lesson ul.vocab { padding-left: 0; }

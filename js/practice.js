@@ -52,19 +52,20 @@ function orderEx(el, ex, done) {
 }
 
 function matchEx(el, ex, done) {
-  const left = ex.pairs.map((p, i) => ({ t: p[0], i }));
-  const right = shuffle(ex.pairs.map((p, i) => ({ t: p[1], i })));
+  // Compare by text so pairs that share the same right side (e.g. I/he → was) all work.
+  const left = ex.pairs.map((p, i) => ({ t: p[0], v: p[1], i }));
+  const right = shuffle(ex.pairs.map((p, i) => ({ t: p[1], v: p[1], i })));
   let sel = null;
   let solved = 0;
-  el.innerHTML = `<div class="match"><div>${left.map((l) => `<button class="opt m" data-side="l" data-i="${l.i}">${esc(l.t)}</button>`).join('')}</div>
-    <div>${right.map((r) => `<button class="opt m" data-side="r" data-i="${r.i}">${esc(r.t)}</button>`).join('')}</div></div><div class="fb"></div>`;
+  el.innerHTML = `<div class="match"><div>${left.map((l) => `<button class="opt m" data-side="l" data-i="${l.i}" data-v="${esc(l.v)}">${esc(l.t)}</button>`).join('')}</div>
+    <div>${right.map((r) => `<button class="opt m" data-side="r" data-i="${r.i}" data-v="${esc(r.v)}">${esc(r.t)}</button>`).join('')}</div></div><div class="fb"></div>`;
   $$('.m', el).forEach((b) => b.addEventListener('click', () => {
     if (b.disabled) return;
     if (!sel || sel.dataset.side === b.dataset.side) {
       $$('.m.sel', el).forEach((x) => x.classList.remove('sel'));
       sel = b; b.classList.add('sel'); return;
     }
-    if (sel.dataset.i === b.dataset.i) {
+    if (sel.dataset.v === b.dataset.v) {
       [sel, b].forEach((x) => { x.classList.remove('sel'); x.classList.add('right'); x.disabled = true; });
       sel = null;
       if (++solved === ex.pairs.length) { $('.fb', el).innerHTML = '<div class="feedback ok">✅ All matched!</div>'; done(); }

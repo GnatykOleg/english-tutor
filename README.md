@@ -66,3 +66,13 @@ Pushing to `main` runs the **Deploy to GitHub Pages** workflow. Pages is configu
 - Letter frequency and language speaker data: [Wikipedia](https://en.wikipedia.org/) (CC BY-SA 4.0). Speaker numbers are rounded approximations.
 - "Adverbs of frequency" and "conditionals" charts are teaching guides, not statistics.
 - More practice: [BBC Learning English](https://www.bbc.co.uk/learningenglish), [Cambridge English](https://www.cambridgeenglish.org/learning-english/), [EF](https://www.ef.com/wwen/english-resources/english-grammar/), [Perfect English Grammar](https://www.perfect-english-grammar.com/).
+
+## Generated topics
+
+`data/builder.js` turns compact definitions into full topics (lesson, 6-question quiz, practice, links):
+
+- `V(emoji, title, intro, [[word, meaning, example], …])` — vocabulary topic
+- `G(emoji, title, intro, ruleHtml, options, [[sentence with ___, answer], …])` — grammar topic
+
+Levels live in `data/gen/<level>v.js` (vocabulary) and `data/gen/<level>g.js` (grammar).
+Run `node scripts/validate.mjs` after editing content: it checks quiz answers, duplicate ids and image ids.
