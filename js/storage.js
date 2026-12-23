@@ -102,6 +102,18 @@ export function recordActivity(xp = 0) {
   });
 }
 
+// Mistakes are kept as "topicId|question text" keys; shown again in the mistakes mode.
+export function addMistake(topicId, q) {
+  update((u) => {
+    const key = `${topicId}|${q}`;
+    u.mistakes = [...new Set([...(u.mistakes || []), key])];
+  });
+}
+
+export function clearMistake(topicId, q) {
+  update((u) => { u.mistakes = (u.mistakes || []).filter((k) => k !== `${topicId}|${q}`); });
+}
+
 export function resetProgress() {
-  update((u) => { u.progress = {}; });
+  update((u) => { u.progress = {}; u.mistakes = []; });
 }

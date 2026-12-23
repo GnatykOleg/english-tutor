@@ -1,5 +1,5 @@
 import { topicsByLevel } from '../../data/topics.js';
-import { recordActivity } from '../storage.js';
+import { recordActivity, addMistake, clearMistake } from '../storage.js';
 import { esc, $, $$ } from '../util.js';
 
 const SIZE = 10;
@@ -7,7 +7,7 @@ const SIZE = 10;
 function pick(user) {
   const topics = topicsByLevel(user.level);
   const tried = topics.filter((t) => user.progress[t.id]);
-  const pool = (tried.length >= 3 ? tried : topics).flatMap((t) => t.quiz.map((q) => ({ ...q, from: t.title })));
+  const pool = (tried.length >= 3 ? tried : topics).flatMap((t) => t.quiz.map((q) => ({ ...q, from: t.title, tid: t.id })));
   const out = [];
   while (out.length < SIZE && pool.length) out.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0]);
   return out;
@@ -34,7 +34,7 @@ export function renderReview(root, user) {
   const answer = (k) => {
     const q = qs[i];
     const ok = k === q.a;
-    if (ok) score++;
+    if (ok) { score++; clearMistake(q.tid, q.q); } else addMistake(q.tid, q.q);
     $$('.opt', root).forEach((b) => {
       b.disabled = true;
       if (+b.dataset.k === q.a) b.classList.add('right');

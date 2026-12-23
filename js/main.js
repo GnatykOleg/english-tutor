@@ -3,6 +3,7 @@ import { renderLogin } from './views/login.js';
 import { renderLevels } from './views/levels.js';
 import { renderHome } from './views/home.js';
 import { renderReview } from './views/review.js';
+import { renderMistakes } from './views/mistakes.js';
 import { renderTopic } from './views/topic.js';
 import { initSpeech } from './speech.js';
 import { currentTheme, toggleTheme } from './theme.js';
@@ -37,6 +38,7 @@ function render() {
   if (!user.level || route === 'levels') {
     return renderLevels(view, user, () => { location.hash = '#/'; render(); });
   }
+  if (route === 'mistakes') return renderMistakes(view, user);
   if (route === 'review') return renderReview(view, user);
   if (route === 'topic' && arg) return renderTopic(view, user, arg, render);
   renderHome(view, user, render);
