@@ -4,6 +4,8 @@ import { renderLevels } from './views/levels.js';
 import { renderHome } from './views/home.js';
 import { renderReview } from './views/review.js';
 import { renderTopic } from './views/topic.js';
+import { initSpeech } from './speech.js';
+import { currentTheme, toggleTheme } from './theme.js';
 import { esc, $ } from './util.js';
 
 const app = document.getElementById('app');
@@ -13,12 +15,13 @@ function shell(user) {
     <div class="wrap">
       <header class="topbar">
         <a class="brand" href="#/">🎓 English Tutor</a>
-        <div class="user"><span class="name">${esc(user.login)}</span>
+        <div class="user"><button class="btn ghost small" id="theme" title="Switch theme" aria-label="Switch theme">${currentTheme() === 'dark' ? '☀️' : '🌙'}</button><span class="name">${esc(user.login)}</span>
           <span class="avatar">${esc(user.login[0].toUpperCase())}</span>
           <button class="btn ghost small" id="out">Sign out</button></div>
       </header>
       <main id="view"></main>
     </div>`;
+  $('#theme', app).onclick = (e) => { toggleTheme(); e.currentTarget.textContent = currentTheme() === 'dark' ? '☀️' : '🌙'; };
   $('#out', app).onclick = () => { signOut(); location.hash = '#/'; render(); };
   return $('#view', app);
 }
@@ -39,5 +42,6 @@ function render() {
   renderHome(view, user, render);
 }
 
+initSpeech();
 window.addEventListener('hashchange', render);
 render();

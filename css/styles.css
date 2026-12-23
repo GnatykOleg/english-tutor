@@ -111,3 +111,28 @@ figcaption { font-size: .78rem; color: var(--muted); margin-top: 6px; }
 .flash .fh { color: var(--muted); font-size: .95rem; }
 .stats { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
 .stat { background: #faf9ff; border: 1px solid var(--line); border-radius: 14px; padding: 8px 14px; font-weight: 700; }
+
+.say { appearance: none; border: 0; background: #efecff; border-radius: 999px; padding: 2px 9px; cursor: pointer; font: inherit; font-size: .85rem; color: var(--primary-dark); }
+.say:hover { background: var(--primary); color: #fff; }
+
+html[data-theme="dark"] {
+  --bg: #14132a; --card: #1e1d3a; --ink: #ecebff; --muted: #a3a1c7; --primary: #8b7dff; --primary-dark: #b3a9ff;
+  --line: #34326b; --shadow: 0 8px 28px rgba(0, 0, 0, .45); color-scheme: dark;
+}
+html[data-theme="dark"] input[type=text] { background: #17163a; }
+html[data-theme="dark"] .tabs, html[data-theme="dark"] .pill, html[data-theme="dark"] .bar, html[data-theme="dark"] .opt.sel, html[data-theme="dark"] .say { background: #2a2958; }
+html[data-theme="dark"] .tabs button.on { background: #3a3878; color: #fff; }
+html[data-theme="dark"] .pill.done { background: #174a35; color: #7be0ae; }
+html[data-theme="dark"] .opt, html[data-theme="dark"] .chip { background: #24234a; }
+html[data-theme="dark"] .opt:hover:not(:disabled) { background: #2d2b5c; }
+html[data-theme="dark"] .opt.right, html[data-theme="dark"] .feedback.ok, html[data-theme="dark"] .chip:disabled, html[data-theme="dark"] .ex-card.solved { background: #163f31; color: #8be8b8; }
+html[data-theme="dark"] .opt.wrong, html[data-theme="dark"] .feedback.no { background: #4a1f2a; color: #ff9aa2; }
+html[data-theme="dark"] .lesson .tip { background: #3b3320; }
+html[data-theme="dark"] .lesson .ex, html[data-theme="dark"] .vocab li, html[data-theme="dark"] .stat { background: #27265a; }
+html[data-theme="dark"] .wordwall { background: linear-gradient(135deg, #3b3320, #3b2038); }
+html[data-theme="dark"] .flash { background: linear-gradient(135deg, #24234a, #1d3a40); }
+html[data-theme="dark"] figure img { background: #2a2958; }
+html[data-theme="dark"] .btn.ghost { color: var(--primary-dark); }
+html[data-theme="dark"] body { background: radial-gradient(1200px 600px at 10% -10%, #2b2563 0, transparent 60%), radial-gradient(900px 500px at 100% 0, #12394a 0, transparent 55%), var(--bg); }
+html[data-theme="dark"] .user, html[data-theme="dark"] .user .name { color: var(--ink); }
+html[data-theme="dark"] .btn.ghost { border-color: #4b49a0; }

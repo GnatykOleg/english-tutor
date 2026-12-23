@@ -29,6 +29,7 @@ function renderFlashcards(host, words) {
     host.innerHTML = `
       <div class="row spread"><h2 style="margin:0">🃏 Flashcards</h2><span class="muted">${deck.length} left</span></div>
       <button type="button" class="flash" id="flip"><span class="fw">${esc(w)}</span><span class="fh">Tap to flip</span></button>
+      <div style="text-align:center;margin-top:8px"><button type="button" class="say" data-say="${esc(w)}">🔊 Listen</button></div>
       <div class="row" id="fc-btns" style="justify-content:center;margin-top:12px;visibility:hidden">
         <button class="btn ghost small" id="fc-no">🔁 Again</button>
         <button class="btn small" id="fc-yes">✅ I know it</button></div>`;
