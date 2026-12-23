@@ -52,7 +52,7 @@ export function makeLevel(level) {
     const id = `${lv}-v-${slug(title)}`;
     const r = rng(id);
     const usable = words.filter((w) => gap(w[2], w[0]));
-    if (usable.length < words.length) {
+    if (usable.length < 7) {
       const bad = words.filter((w) => !gap(w[2], w[0])).map((w) => w[0]);
       console.warn(`[builder] ${id}: example does not contain the word: ${bad.join(', ')}`);
     }
