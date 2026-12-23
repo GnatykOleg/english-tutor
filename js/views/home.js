@@ -23,6 +23,7 @@ export function renderHome(root, user, rerender) {
   const next = LEVELS[idx + 1];
   const attempts = Object.values(user.progress).reduce((s, p) => s + p.attempts, 0);
   const allDone = done === topics.length;
+  const mistakes = (user.mistakes || []).length;
 
   root.innerHTML = `
     <section class="card">
@@ -37,6 +38,7 @@ export function renderHome(root, user, rerender) {
         <span class="stat">🔥 ${user.stats?.streak || 0}-day streak</span>
         <span class="stat">⭐ ${user.stats?.xp || 0} XP</span>
         <a class="btn small" href="#/review">🎲 Mixed review</a>
+        <a class="btn small ${mistakes ? '' : 'ghost'}" href="#/mistakes">🛠️ Mistakes${mistakes ? ` (${mistakes})` : ''}</a>
       </div>
       <p style="margin:16px 0 6px"><b>${done} / ${topics.length}</b> topics passed (70%+)</p>
       <div class="bar"><i style="width:${topics.length ? (done / topics.length) * 100 : 0}%"></i></div>

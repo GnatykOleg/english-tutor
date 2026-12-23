@@ -8,6 +8,7 @@ Live: **https://gnatykoleg.github.io/english-tutor/**
 - **Login** saved in `localStorage` — registration rejects a login that already exists (case-insensitive).
 - **Level picker** (A1 → A2 → B1 → B2 → C1 → C2); a "level up" prompt appears when all topics of a level are passed.
 - **437 topics**: about 100 each for A1, A2, B1 and B2 (vocabulary and grammar), 12 each for C1 and C2, with a short lesson, quiz, interactive practice and links.
+- **Mistakes mode**: wrong quiz answers are saved and can be re-practised until fixed.
 - **Flashcards** on every vocabulary topic, a **mixed review** quiz (10 random questions from your level), a daily **streak** and **XP**.
 - **Listen** buttons (🔊) on every word via the browser's speech synthesis, and a 🌙/☀️ **dark theme** (follows the system setting, remembered in localStorage).
 - Extra pictures for concrete vocabulary topics, found by `scripts/auto-images.mjs` (Wikimedia Commons, author and licence shown under each photo).

@@ -1,5 +1,5 @@
 import { topicById } from '../../data/topics.js';
-import { saveResult } from '../storage.js';
+import { saveResult, addMistake, clearMistake } from '../storage.js';
 import { renderChart } from '../charts.js';
 import { renderPractice } from '../practice.js';
 import { PRACTICE } from '../../data/practice.js';
@@ -106,7 +106,7 @@ export async function renderTopic(root, user, topicId, rerender) {
     const answer = (k) => {
       const q = topic.quiz[i];
       const ok = k === q.a;
-      if (ok) score++;
+      if (ok) { score++; clearMistake(topic.id, q.q); } else addMistake(topic.id, q.q);
       $$('.opt', box).forEach((b) => {
         b.disabled = true;
         if (+b.dataset.k === q.a) b.classList.add('right');
