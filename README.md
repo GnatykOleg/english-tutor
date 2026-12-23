@@ -7,7 +7,7 @@ Live: **https://gnatykoleg.github.io/english-tutor/**
 
 - **Login** saved in `localStorage` — registration rejects a login that already exists (case-insensitive).
 - **Level picker** (A1 → A2 → B1 → B2 → C1 → C2); a "level up" prompt appears when all topics of a level are passed.
-- **48 topics** (8 per level) with a short lesson, pictures, a 6-question quiz and links to more practice.
+- **72 topics** (12 per level) with a short lesson, pictures, a 6-question quiz and links to more practice.
 - **Interactive practice** in every topic: fill the gap, build the sentence, match the pairs (ungraded).
 - **Wordwall links** per topic (community games by keyword; Wordwall blocks bots, so links follow its public URL pattern and are not auto-checked).
 - **Pictures from Wikimedia Commons** — every image shows author, license and a link to its source page.
@@ -40,6 +40,7 @@ data/levels.js        CEFR levels
 data/topics.js        first 12 topics: lessons, quizzes, chart data, links
 data/topics-extra.js  18 more topics (with their own practice and Wordwall keywords)
 data/topics-more.js   18 more topics (same shape)
+data/topics-batch4.js 24 more topics (same shape)
 data/practice.js      practice exercises for the first 12 topics
 data/wordwall.js      Wordwall keywords and link builder
 js/practice.js        interactive exercise engine

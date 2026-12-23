@@ -7,6 +7,7 @@ const EF = { title: 'EF English grammar guides', url: 'https://www.ef.com/wwen/e
 
 import { EXTRA } from './topics-extra.js';
 import { MORE } from './topics-more.js';
+import { BATCH4 } from './topics-batch4.js';
 
 const BASE = [
   // ───────────── A1 ─────────────
@@ -379,7 +380,7 @@ const withMoreImages = (t) => ({
   ],
 });
 
-export const TOPICS = [...BASE, ...EXTRA, ...MORE].map(withMoreImages);
+export const TOPICS = [...BASE, ...EXTRA, ...MORE, ...BATCH4].map(withMoreImages);
 
 export const topicsByLevel = (level) => TOPICS.filter((t) => t.level === level);
 export const topicById = (id) => TOPICS.find((t) => t.id === id);
