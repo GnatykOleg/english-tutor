@@ -1,6 +1,9 @@
 import { topicById } from '../../data/topics.js';
 import { saveResult } from '../storage.js';
 import { renderChart } from '../charts.js';
+import { renderPractice } from '../practice.js';
+import { PRACTICE } from '../../data/practice.js';
+import { wordwallLinks } from '../../data/wordwall.js';
 import { esc, $, $$ } from '../util.js';
 
 let IMAGES = null;
@@ -35,12 +38,14 @@ export async function renderTopic(root, user, topicId, rerender) {
         </figure>`).join('')}</div>` : ''}
     </section>
     ${renderChart(topic.chart)}
+    ${PRACTICE[topic.id] ? '<section class="card" style="margin-top:16px" id="practice"></section>' : ''}
     <section class="card" style="margin-top:16px" id="quiz"></section>
     <section class="card sources" style="margin-top:16px">
       <h3>🔗 Practice more</h3>
-      <ul>${topic.links.map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a> — ${esc(l.note)}</li>`).join('')}</ul>
+      <ul>${[...wordwallLinks(topic.id), ...topic.links].map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a> — ${esc(l.note)}</li>`).join('')}</ul>
     </section>`;
 
+  if (PRACTICE[topic.id]) renderPractice($('#practice', root), PRACTICE[topic.id]);
   const box = $('#quiz', root);
   const startScreen = () => {
     box.innerHTML = `

@@ -89,3 +89,14 @@ figcaption { font-size: .78rem; color: var(--muted); margin-top: 6px; }
 .stat { background: #f6f4ff; border-radius: 16px; padding: 12px 16px; }
 .stat b { display: block; font-size: 1.6rem; }
 @media (max-width: 520px) { .card { padding: 18px; } .user .name { display: none; } }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.chips.line { padding: 8px; border: 2px dashed var(--line); border-radius: 14px; align-items: center; }
+.chip { font: inherit; font-weight: 700; padding: 8px 14px; border-radius: 12px; border: 2px solid var(--line); background: #fff; cursor: pointer; color: var(--ink); }
+.chip:hover:not(:disabled) { border-color: var(--primary); }
+.chip:disabled { border-color: var(--good); background: #e8f9f0; }
+.match { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.match > div { display: grid; gap: 8px; align-content: start; }
+.opt.sel { border-color: var(--primary); background: #efecff; }
+.ex-card { border: 2px solid var(--line); border-radius: 16px; padding: 14px; margin: 12px 0; }
+.ex-card.solved { border-color: var(--good); background: #fbfffd; }
+.wordwall { background: linear-gradient(135deg, #fff3d6, #ffe0f0); }
