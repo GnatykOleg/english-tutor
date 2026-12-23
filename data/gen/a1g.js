@@ -59,7 +59,7 @@ export const A1G = [
     ]),
   G('🙋', 'Subject pronouns', 'I, you, he, she, it, we, they.',
     '<p>Pronouns replace nouns as the subject: Anna → <b>she</b>, Tom → <b>he</b>, the dog → <b>it</b>, Tom and I → <b>we</b>, the girls → <b>they</b>.</p>',
-    ['I', 'you', 'he', 'she', 'it', 'we', 'they'], [
+    [], [
       ['Anna is my friend. ___ is from Spain.', 'She'], ['Tom is tall. ___ plays basketball.', 'He'], ['The cat is small. ___ is black.', 'It'], ['My parents are at home. ___ are cooking.', 'They'],
       ['Tom and I are friends. ___ play together.', 'We'], ['Tom, ___ are my best friend.', 'you'], ['The books are new. ___ are on the table.', 'They'], ['My sister is a doctor. ___ works at a hospital.', 'She'],
     ]),
@@ -101,9 +101,9 @@ export const A1G = [
     ]),
   G('🙏', 'Can: asking & permission', 'Can I…? Can you…?',
     '<p>Ask permission with <b>Can I…?</b> Ask for help with <b>Can you…?</b> Answer: Yes, you <b>can</b>. / Sorry, I <b>can’t</b>.</p>',
-    ['Can', 'can', 'can’t'], [
-      ['___ I open the window?', 'Can'], ['___ you help me, please?', 'Can'], ['Yes, you ___.', 'can'], ['Sorry, I ___ come tonight.', 'can’t'],
-      ['___ we sit here?', 'Can'], ['___ you speak slowly, please?', 'Can'], ['No, you ___. It’s not allowed.', 'can’t'], ['Yes, of course I ___.', 'can'],
+    ['can', 'can’t'], [
+      ['Excuse me, ___ I open the window?', 'can'], ['Hello, ___ you help me, please?', 'can'], ['Yes, you ___.', 'can'], ['Sorry, I ___ come tonight.', 'can’t'],
+      ['Excuse me, ___ we sit here?', 'can'], ['Sorry, ___ you speak slowly, please?', 'can'], ['No, you ___. It’s not allowed.', 'can’t'], ['Yes, of course I ___.', 'can'],
     ]),
   G('❤️', 'Like + -ing', 'I like swimming.',
     '<p>After <b>like, love, hate, enjoy</b> use the <b>-ing</b> form: I like <b>swimming</b>. She enjoys <b>reading</b>.</p>',
@@ -169,7 +169,7 @@ export const A1G = [
     '<p>Past of <b>to be</b>: I/he/she/it <b>was</b>, you/we/they <b>were</b>. Negative: <b>wasn’t / weren’t</b>. Questions: <b>Was</b> he…? <b>Were</b> you…?</p>',
     ['was', 'were', 'wasn’t', 'weren’t'], [
       ['I ___ at school yesterday.', 'was'], ['They ___ on holiday last week.', 'were'], ['She ___ happy. She was sad.', 'wasn’t'], ['We ___ tired. We felt fine.', 'weren’t'],
-      ['___ he at home last night?', 'Was'], ['___ you in Paris in May?', 'Were'], ['It ___ a nice day.', 'was'], ['The shops ___ open. They were closed.', 'weren’t'],
+      ['Last night, ___ he at home?', 'was'], ['In May, ___ you in Paris?', 'were'], ['It ___ a nice day.', 'was'], ['The shops ___ open. They were closed.', 'weren’t'],
     ]),
   G('⏪', 'Past simple: regular verbs', 'walked, played, watched.',
     '<p>Regular verbs add <b>-ed</b>: walk → walk<b>ed</b>. After e add <b>-d</b>: like → like<b>d</b>. Consonant + y → <b>-ied</b>: study → stud<b>ied</b>.</p>',

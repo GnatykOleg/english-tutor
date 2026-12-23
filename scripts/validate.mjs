@@ -14,6 +14,7 @@ for (const t of TOPICS) {
   t.quiz.forEach((q, i) => {
     if (!(q.a >= 0 && q.a < q.o.length)) err(t, `quiz ${i}: bad answer index`);
     if (new Set(q.o).size !== q.o.length) err(t, `quiz ${i}: duplicate options`);
+    else if (new Set(q.o.map((x) => x.toLowerCase())).size !== q.o.length) err(t, `quiz ${i}: options differ only by case (${q.o.join(' / ')})`);
     if (q.o.length < 2) err(t, `quiz ${i}: fewer than 2 options`);
   });
   (t.images || []).forEach((i) => { if (!images[i.id]) err(t, `unknown image ${i.id}`); });
