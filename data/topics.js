@@ -14,6 +14,8 @@ import { A2V } from './gen/a2v.js';
 import { A2G } from './gen/a2g.js';
 import { B1V } from './gen/b1v.js';
 import { B1G } from './gen/b1g.js';
+import { B2V } from './gen/b2v.js';
+import { B2G } from './gen/b2g.js';
 
 const BASE = [
   // ───────────── A1 ─────────────
@@ -386,7 +388,7 @@ const withMoreImages = (t) => ({
   ],
 });
 
-export const TOPICS = [...BASE, ...EXTRA, ...MORE, ...BATCH4, ...A1V, ...A1G, ...A2V, ...A2G, ...B1V, ...B1G].map(withMoreImages);
+export const TOPICS = [...BASE, ...EXTRA, ...MORE, ...BATCH4, ...A1V, ...A1G, ...A2V, ...A2G, ...B1V, ...B1G, ...B2V, ...B2G].map(withMoreImages);
 
 export const topicsByLevel = (level) => TOPICS.filter((t) => t.level === level);
 export const topicById = (id) => TOPICS.find((t) => t.id === id);
