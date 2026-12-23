@@ -6,6 +6,7 @@ const CAMBRIDGE = { title: 'Cambridge English — free learning resources', url:
 const EF = { title: 'EF English grammar guides', url: 'https://www.ef.com/wwen/english-resources/english-grammar/' };
 
 import { EXTRA } from './topics-extra.js';
+import { MORE } from './topics-more.js';
 
 const BASE = [
   // ───────────── A1 ─────────────
@@ -355,12 +356,30 @@ const MORE_IMAGES = {
   'c2-idioms': [['rain', 'It’s raining cats and dogs.']],
 };
 
+const MORE_IMAGES_2 = {
+  'a1-be-countries': [['eiffel', 'Paris, France'], ['greatwall', 'China'], ['fuji', 'Japan']],
+  'b1-present-perfect': [['eiffel', 'Have you ever been to Paris?'], ['colosseum', 'I’ve seen the Colosseum.'], ['greatwall', 'She has walked on the Great Wall.']],
+  'b2-passive': [['eiffel', 'The Eiffel Tower was completed in 1889.'], ['colosseum', 'The Colosseum was built almost 2,000 years ago.'], ['greatwall', 'The Great Wall was built over many centuries.']],
+  'a2-travel-past': [['beach', 'We went to the beach.'], ['island', 'They flew to an island.']],
+  'a2-routine': [['sandwich', 'I have a sandwich for lunch.']],
+  'a2-shopping': [['milk', 'some milk'], ['cheese', 'a piece of cheese'], ['orange', 'an orange'], ['carrot', 'some carrots'], ['egg', 'an egg']],
+  'a1-food-animals': [['milk', 'a glass of milk'], ['egg', 'an egg'], ['strawberry', 'a strawberry'], ['horse', 'a horse'], ['elephant', 'an elephant']],
+  'c1-inversion': [['niagara', 'Never have I seen such a waterfall.']],
+  'c2-synonyms': [['lake', 'to gaze at the lake'], ['desert', 'to trudge through the desert']],
+  'c2-figurative': [['moon', 'The moon smiled down on us.'], ['sun', 'The sun was a golden coin.']],
+  'b1-future': [['beach', 'Next summer we’re going to the beach.']],
+  'b2-conditionals': [['island', 'If I won the lottery, I’d buy an island.']],
+};
+
 const withMoreImages = (t) => ({
   ...t,
-  images: [...t.images, ...(MORE_IMAGES[t.id] || []).map(([id, caption]) => ({ id, caption }))],
+  images: [
+    ...t.images,
+    ...[...(MORE_IMAGES[t.id] || []), ...(MORE_IMAGES_2[t.id] || [])].map(([id, caption]) => ({ id, caption })),
+  ],
 });
 
-export const TOPICS = [...BASE, ...EXTRA].map(withMoreImages);
+export const TOPICS = [...BASE, ...EXTRA, ...MORE].map(withMoreImages);
 
 export const topicsByLevel = (level) => TOPICS.filter((t) => t.level === level);
 export const topicById = (id) => TOPICS.find((t) => t.id === id);
